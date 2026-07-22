@@ -393,7 +393,7 @@ Original collaborative codebase: [pajonnakuti/satelliteGAN](https://github.com/p
 
 <p align="center">
   <b>Built with ❤️ for operational oceanography</b><br/>
-  🏛️ INCOIS, Hyderabad · 🎓 ICFAI Foundation for Higher Education<br/>
+  🏛️ INCOIS, Hyderabad >
   <img src="https://img.shields.io/badge/Data-OISST%20v2.1%20%7C%20Argo-blue?style=flat"/>
   <img src="https://img.shields.io/badge/Domain-Ocean%20Forecasting-teal?style=flat"/>
   <img src="https://img.shields.io/badge/Completed-June%202026-green?style=flat"/>
