@@ -13,7 +13,7 @@
 
 <p align="center">
   🏛️ <b>INCOIS</b> — Indian National Centre for Ocean Information Services<br/>
-  👤 <b>M. Medha</b> · ICFAI Foundation for Higher Education (IFHE)
+  
 </p>
 
 ---
